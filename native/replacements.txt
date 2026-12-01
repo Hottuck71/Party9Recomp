@@ -29,3 +29,4 @@
 80210418 memmove
 80004714 memset
 80073660 SetFieldsPerFrame
+80197970 GXCopyTexWatch
