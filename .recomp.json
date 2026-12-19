@@ -1,0 +1,25 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Mario Party 9",
+  "wikidata": "Q608920",
+  "system": "Wii",
+  "type": "recomp",
+  "original": {
+    "region": "USA",
+    "serial": "SSQE01"
+  },
+  "project": "Party9Recomp",
+  "status": "released",
+  "targets": [
+    "Windows"
+  ],
+  "toolchain": "DolRecomp",
+  "approach": "Static recompilation built on the player's own PC from their own disc, with the aurora graphics layer",
+  "maintainers": [
+    {
+      "name": "Hottuck71",
+      "link": "https://github.com/Hottuck71"
+    }
+  ],
+  "notes": "Includes a setup launcher, Wii Remote, Joy-Con and gamepad support, online play with friends, save import from a Wii or Dolphin, and texture and file mods. Most boards and minigames have not been played through yet."
+}
